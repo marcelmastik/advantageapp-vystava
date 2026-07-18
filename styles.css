@@ -1,14 +1,12 @@
 * { box-sizing: border-box; }
 
+html, body { height: 100%; }
+
 body {
   margin: 0;
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
   background: #eceef1;
   font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  overflow: hidden; /* kiosek vyplní celé okno, bez scrollu */
 }
 
 a { color: #1F3147; text-decoration: none; }
@@ -17,14 +15,13 @@ a:hover { color: #16232f; }
 input { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
 input::placeholder { color: #b3b7bc; }
 
-/* ===== kiosk frame ===== */
+/* ===== kiosk frame — vyplní celé okno prohlížeče ===== */
 .kiosk {
-  width: 1440px;
-  height: 960px;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh; /* korektní výška i s lištami prohlížeče na mobilu/tabletu */
   background: #fff;
-  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 24px 60px rgba(0,0,0,.18);
   display: flex;
   flex-direction: column;
   color: #17191c;
@@ -139,3 +136,65 @@ input::placeholder { color: #b3b7bc; }
 .sent__text b { color: #3d4145; }
 .sent__done { margin-top: 8px; background: #17191c; color: #fff; padding: 14px 30px; border-radius: 11px; cursor: pointer; font: 600 15px 'Archivo'; }
 .sent__done:hover { background: #2c3034; }
+
+/* =========================================================================
+   RESPONZIVITA
+   ========================================================================= */
+
+/* modal se vždy vejde do okna */
+.modal { max-width: 92vw; }
+
+/* ---- velké / výstavní displeje: vše o něco větší a vzdušnější ---------- */
+@media (min-width: 1700px) {
+  .cat { width: 340px; }
+  .cat__logo { height: 26px; }
+  .prod__name { font-size: 16px; }
+  .prod__adv .txt { font-size: 12.5px; }
+  .detail { width: 520px; }
+  .detail__name { font-size: 40px; }
+  .detail__tagline { font-size: 16px; }
+  .detail__desc { font-size: 15.5px; }
+  .feat__t { font-size: 15px; }
+  .feat__d { font-size: 13.5px; }
+  .spec { font-size: 14px; }
+  .cta { padding: 20px 22px; }
+  .cta__text { font-size: 18px; }
+  .main__top { height: 66px; }
+}
+
+@media (min-width: 2400px) {
+  .cat { width: 420px; }
+  .detail { width: 640px; }
+  .detail__name { font-size: 48px; }
+  .detail__desc { font-size: 18px; }
+  .feat__t { font-size: 17px; }
+  .feat__d { font-size: 15px; }
+  .spec { font-size: 16px; }
+  .cta__text { font-size: 21px; }
+  .figure__cap, .main__crumb, .cat__label { font-size: 13px; }
+}
+
+/* ---- tablet / úzké okno na šířku: detail pod obrázek ------------------- */
+@media (max-width: 1024px) {
+  body { overflow: auto; }
+  .kiosk { height: auto; min-height: 100dvh; }
+  .main__cols { flex-direction: column; }
+  .figure { min-height: 46vh; }
+  .detail { width: 100%; border-left: none; border-top: 1px solid rgba(23,25,28,.10); }
+  .detail__scroll { overflow: visible; }
+}
+
+/* ---- telefon / svisle: vše na výšku, katalog nahoře ------------------- */
+@media (max-width: 720px) {
+  .kiosk__body { flex-direction: column; }
+  .cat { width: 100%; border-right: none; border-bottom: 1px solid rgba(23,25,28,.10); }
+  .cat__list { max-height: 220px; }
+  .main__top { height: auto; padding: 12px 16px; flex-wrap: wrap; gap: 8px; }
+  .figure { padding: 14px; min-height: 40vh; }
+  .detail__scroll { padding: 18px 16px; }
+  .detail__cta { padding: 14px 16px 18px; }
+  .row2 { grid-template-columns: 1fr; }
+  .field--half { max-width: 100%; }
+  .modal__body { padding: 18px 18px 20px; }
+  .modal__head { padding: 18px 18px 14px; }
+}
