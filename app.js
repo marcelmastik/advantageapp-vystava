@@ -121,7 +121,7 @@
           </div>
           <div class="cat__label">Produkty</div>
           <div class="cat__list">${catalog}</div>
-          <div class="cat__foot">Zobrazeno 6 z 20 modelů OTEC</div>
+          <div class="cat__foot">${PRODUCTS.length} produktů</div>
         </div>
 
         <div class="main">
