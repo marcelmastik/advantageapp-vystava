@@ -94,6 +94,8 @@ input::placeholder { color: #b3b7bc; }
   flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain;
   scrollbar-width: thin; scrollbar-color: rgba(23,25,28,.25) transparent;
 }
+/* položky v detailu se nesmí stlačovat — jinak se dlouhé tabulky "sfouknou" na nulu */
+.detail__scroll > * { flex: none; }
 .detail__scroll::-webkit-scrollbar { width: 8px; }
 .detail__scroll::-webkit-scrollbar-track { background: transparent; }
 .detail__scroll::-webkit-scrollbar-thumb { background: rgba(23,25,28,.22); border-radius: 4px; }
@@ -114,6 +116,52 @@ input::placeholder { color: #b3b7bc; }
 .spec:first-child { border-top: none; }
 .spec__k { color: #8a8f95; flex: none; }
 .spec__v { text-align: right; }
+
+/* ---- provozní režimy ---- */
+.modes { display: flex; flex-direction: column; gap: 9px; }
+.mode { border-left: 2px solid rgba(31,49,71,.35); padding: 1px 0 1px 11px; }
+.mode__t { font: 600 13px 'IBM Plex Sans'; }
+.mode__d { font: 400 12px/1.45 'IBM Plex Sans'; color: #797f86; margin-top: 2px; }
+
+/* ---- pro koho je produkt ---- */
+.aud { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.aud__card { border: 1px solid rgba(23,25,28,.12); border-radius: 9px; padding: 11px 12px; background: #fbfbfa; }
+.aud__t { font: 600 12.5px/1.3 'IBM Plex Sans'; color: #1F3147; }
+.aud__d { font: 400 11.5px/1.45 'IBM Plex Sans'; color: #6a6f75; margin-top: 4px; }
+
+/* ---- tabulka modelů v řadě ---- */
+.models {
+  border: 1px solid rgba(23,25,28,.10); border-radius: 10px; overflow: auto;
+  max-height: 320px;
+  scrollbar-width: thin; scrollbar-color: rgba(23,25,28,.25) transparent;
+}
+.models::-webkit-scrollbar { width: 8px; height: 8px; }
+.models::-webkit-scrollbar-thumb { background: rgba(23,25,28,.22); border-radius: 4px; }
+.models__tbl { border-collapse: collapse; width: max-content; min-width: 100%; font: 500 12px 'IBM Plex Mono'; }
+.models__tbl th, .models__tbl td { padding: 8px 11px; text-align: right; white-space: nowrap; border-top: 1px solid rgba(23,25,28,.07); }
+.models__tbl thead th {
+  position: sticky; top: 0; z-index: 2;
+  background: #f4f3f0; color: #8a8f95; font: 600 10px 'IBM Plex Mono';
+  letter-spacing: .04em; text-transform: uppercase; border-top: none;
+}
+/* první sloupec (model) přišpendlený vlevo, ať je při posunu pořád vidět */
+.models__tbl th:first-child, .models__tbl td:first-child {
+  position: sticky; left: 0; text-align: left;
+  background: #fff; font-weight: 600; color: #17191c;
+  box-shadow: 1px 0 0 rgba(23,25,28,.08);
+}
+.models__tbl thead th:first-child { background: #f4f3f0; z-index: 3; }
+.models__tbl tbody tr:hover td { background: #f7f8f9; }
+.models__tbl tbody tr:hover td:first-child { background: #f7f8f9; }
+.models__hint { font: 400 10.5px 'IBM Plex Sans'; color: #a2a7ad; margin-top: -6px; }
+
+/* select ve formuláři vypadá jako ostatní pole */
+.field select {
+  width: 100%; height: 46px; border: 1px solid rgba(23,25,28,.16); border-radius: 9px;
+  padding: 0 12px; font: 400 14.5px 'IBM Plex Sans'; color: #17191c; background: #fff;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif; cursor: pointer;
+}
+.field select:focus { border-color: #1F3147; outline: none; }
 
 .detail__cta { padding: 15px 24px 20px; border-top: 1px solid rgba(23,25,28,.10); flex: none; }
 .cta { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #1F3147; color: #fff; padding: 16px 18px; border-radius: 11px; cursor: pointer; }

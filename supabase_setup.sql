@@ -17,8 +17,13 @@ create table if not exists public.presentation_requests (
 
   -- KTEROU prezentaci chce (produkt, na kterém uživatel byl)
   product_id    text not null,   -- např. 'cf-series'
-  product_name  text not null    -- např. 'CF Series'
+  product_name  text not null,   -- např. 'CF Series'
+  model         text             -- nepovinně konkrétní model, např. 'CF 2×18'
 );
+
+-- Kdyby tabulka už existovala z dřívějška, přidá chybějící sloupec:
+alter table public.presentation_requests
+  add column if not exists model text;
 
 -- 2) Zapnout Row Level Security
 alter table public.presentation_requests enable row level security;

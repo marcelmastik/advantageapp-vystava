@@ -21,12 +21,45 @@
     },
     {
       id: "cf-series", name: "CF Series", tagline: "Diskové odstředivé omílání",
-      img: B + "d32e5f6fafdbf33f581b7fed518cd70ec7f9450e-4128x4384.jpg?w=1100&fit=max&auto=format",
-      segments: ["Strojírenství", "Automotive", "Medical", "Dental", "Šperkařství"],
-      adv: ["12 modelů od 1×9 do 4×50", "Systém nulové mezery pro precizní díly"],
-      desc: "Modulární řada s 12 modely od CF 1×9 (118 kg, 9 l) po CF 4×50 (1 050 kg, 50 l). 75 procesních programů, úložiště až 5 000. Až 20× rychlejší než vibrační omílání.",
-      features: [["Systém nulové mezery", "Jemné obrobky se neztratí ani nepoškodí (Ø 0,5 mm, tl. 0,08 mm)."], ["75 programů ze stroje", "Úložiště až 5 000 individuálních receptů, dotykový panel."], ["12 modelů 1×9–4×50", "6 výkonových úrovní × konfigurace 1–4 nádob."], ["Ra ≤ 0,02 µm bez deformace", "Vysoký lesk i v hlubokých zákoutích obrobku."]],
-      specs: [["Počet modelů", "12"], ["Objem nádoby", "9 – 50 l"], ["Hmotnost", "118 – 1 050 kg"], ["Programová knihovna", "75 programů"], ["Úložiště programů", "5 000"], ["Drsnost", "Ra ≤ 0,02 µm"]]
+      img: "img/cf-series.jpg",
+      segments: ["Strojírenství", "Automotive", "Medical", "Dental", "Šperkařství", "Aditivní výroba"],
+      adv: ["12 modelů od 1×9 do 4×50", "Až 20× účinnější než vibrační omílání"],
+      desc: "Modulární kotoučové omílací stroje pro rychlé a opakovatelné odjehlování, broušení, vyhlazování a leštění. CF Series dosahuje až 20× vyšší účinnosti než konvenční vibrační omílání a umožňuje zpracovávat i velmi malé a citlivé díly.",
+      features: [
+        ["Až 20× účinnější proces", "Rozdílné odstředivé síly působící na díly a procesní médium vytvářejí výrazně intenzivnější účinek než běžné vibrační omílání."],
+        ["Čtyři operace na jednom stroji", "CF Series umožňuje odjehlování, broušení, vyhlazování i leštění. Změnou média a procesních parametrů lze jeden stroj využít pro různé požadované výsledky."],
+        ["Bezpečné zpracování velmi malých dílů", "Patentovaný systém spáry lze při mokrém omílání zmenšit až na nulu. Jemné díly ani velmi drobné médium se tak nezachytávají mezi kotoučem a nádobou."],
+        ["Modulární řešení pro různé kapacity", "Standardní stroje mohou být vybaveny jednou až čtyřmi procesními nádobami. Systém lze rozšířit o dávkování, oplachování, separaci a automatický návrat média."]
+      ],
+      modes: [
+        ["Mokré omílání", "Směs vody a compoundu průběžně odvádí obroušený materiál. Výsledkem jsou čisté povrchy chráněné proti korozi."],
+        ["Suché omílání", "Keramický systém spáry umožňuje používat velmi jemné leštící granuláty pro dosažení hladkého až vysoce lesklého povrchu."],
+        ["Automatická separace CF MR", "Po dokončení procesu se díly automaticky oddělí od média. Médium se následně vrátí zpět do procesní nádoby."]
+      ],
+      audience: [
+        ["Soustružnické a frézovací dílny", "Rychlé odstraňování otřepů, broušení a leštění obrobků z ražení, frézování a soustružení. Šperky včetně velmi malých obrobků (Ø 0,5 mm, tloušťka 0,08 mm)."],
+        ["Šperkařství a klenotnictví", "Vysoký lesk v hlubokých zákoutích. PLC řízení uloží programy pro různé sady šperků."],
+        ["Medical implantáty", "Ra < 0,02 µm bez deformace obrobků — robustní implantační materiály, keramika, umělé hmoty."],
+        ["Stomatologie", "Leštění akrylových plastových hmot, amorfních materiálů, skleněného porcelánu, tvrdé pryže. Odstranění otřepů + vyhlazení + leštění v jednom procesu."]
+      ],
+      specs: [["Počet modelů", "12 (1×9 – 4×50)"], ["Objem nádoby", "9 – 50 l"], ["Hmotnost", "118 – 1 050 kg"], ["Dosažitelná drsnost", "Ra ≤ 0,02 µm"], ["Programová knihovna", "75 programů"], ["Úložiště programů", "5 000"]],
+      models: {
+        cols: ["Model", "Objem (l)", "Ø nádoby (mm)", "Rozměry Š×H×V (mm)", "Hmotnost (kg)", "Příkon (kVA/V)"],
+        rows: [
+          ["CF 1×9", "1×9", "257", "810 × 1000 × 1620", "118", "1,2 / 230"],
+          ["CF 2×9", "2×9", "257", "1240 × 1000 × 1620", "182", "1,8 / 230"],
+          ["CF 3×9", "3×9", "257", "1670 × 1000 × 1620", "220", "3,0 / 230"],
+          ["CF 4×9", "4×9", "257", "2200 × 1000 × 1620", "254", "3,6 / 400"],
+          ["CF 1×18", "1×18", "333", "880 × 1000 × 1620", "127", "0,9 / 230"],
+          ["CF 2×18", "2×18", "333", "1380 × 1000 × 1620", "200", "2,0 / 230"],
+          ["CF 3×18", "3×18", "333", "1880 × 1000 × 1620", "234", "3,0 / 230"],
+          ["CF 4×18", "4×18", "333", "2405 × 1110 × 1760", "350", "4,5 / 400"],
+          ["CF 1×50", "1×50", "485", "1200 × 1535 × 1680", "265", "2,5 / 230"],
+          ["CF 2×50", "2×50", "485", "2120 × 1535 × 1680", "450", "5,0 / 400"],
+          ["CF 3×50", "3×50", "485", "3040 × 1535 × 1950", "635", "7,5 / 400"],
+          ["CF 4×50", "4×50", "485", "3940 × 1535 × 1950", "1050", "10,0 / 400"]
+        ]
+      }
     },
     {
       id: "cf-oil", name: "CF-Oil", tagline: "Omílání v olejové lázni",
@@ -67,7 +100,7 @@
   ];
 
   /* ---- stav --------------------------------------------------------------- */
-  const state = { selId: PRODUCTS[0].id, modal: false, sent: false, sentEmail: "" };
+  const state = { selId: PRODUCTS[0].id, modal: false, sent: false, sentEmail: "", sentModel: null };
 
   const app = document.getElementById("app");
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => (
@@ -110,6 +143,31 @@
     const specs = p.specs.map((s) => `
       <div class="spec"><span class="spec__k">${esc(s[0])}</span><span class="spec__v">${esc(s[1])}</span></div>`).join("");
 
+    // Provozní režimy — volitelná sekce
+    const modes = !p.modes ? "" : `
+      <div class="detail__sub">Provozní režimy</div>
+      <div class="modes">${p.modes.map((m) => `
+        <div class="mode"><div class="mode__t">${esc(m[0])}</div><div class="mode__d">${esc(m[1])}</div></div>`).join("")}
+      </div>`;
+
+    // Pro koho je produkt — volitelná sekce
+    const audience = !p.audience ? "" : `
+      <div class="detail__sub">Pro koho je ${esc(p.name)}</div>
+      <div class="aud">${p.audience.map((a) => `
+        <div class="aud__card"><div class="aud__t">${esc(a[0])}</div><div class="aud__d">${esc(a[1])}</div></div>`).join("")}
+      </div>`;
+
+    // Modely v řadě — volitelná tabulka (vodorovně scrollovatelná)
+    const models = !p.models ? "" : `
+      <div class="detail__sub">Modely v řadě (${p.models.rows.length})</div>
+      <div class="models">
+        <table class="models__tbl">
+          <thead><tr>${p.models.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead>
+          <tbody>${p.models.rows.map((r) => `<tr>${r.map((v) => `<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody>
+        </table>
+      </div>
+      <div class="models__hint">Tabulkou lze posouvat do stran →</div>`;
+
     app.innerHTML = `
     <div class="kiosk">
       <div class="kiosk__body">
@@ -146,8 +204,11 @@
                 <p class="detail__desc">${esc(p.desc)}</p>
                 <div class="detail__sub">Hlavní vlastnosti</div>
                 <div class="feats">${features}</div>
+                ${modes}
+                ${audience}
                 <div class="detail__sub">Technické parametry</div>
                 <div class="specs">${specs}</div>
+                ${models}
               </div>
               <div class="detail__cta">
                 <div class="cta" data-open-modal>
@@ -176,7 +237,7 @@
           <div class="sent">
             <div class="sent__icon">✓</div>
             <div class="sent__title">Prezentace odeslána</div>
-            <div class="sent__text">Poptávku prezentace produktu <b>${esc(p.name)}</b> jsme zaznamenali na <b>${esc(state.sentEmail)}</b>. Prezentaci vám zašleme obratem.</div>
+            <div class="sent__text">Poptávku prezentace produktu <b>${esc(p.name)}</b>${state.sentModel ? ` (model <b>${esc(state.sentModel)}</b>)` : ""} jsme zaznamenali na <b>${esc(state.sentEmail)}</b>. Prezentaci vám zašleme obratem.</div>
             <div class="sent__done" data-close-modal>Hotovo</div>
           </div>
         </div>
@@ -207,10 +268,20 @@
               <input type="tel" id="f-tel" placeholder="+420 …" autocomplete="tel">
             </label>
           </div>
-          <label class="field field--half">
-            <span class="field__label">IČO <span class="opt">(nepovinné)</span></span>
-            <input type="text" id="f-ico" placeholder="12345678">
-          </label>
+          <div class="row2">
+            <label class="field">
+              <span class="field__label">IČO <span class="opt">(nepovinné)</span></span>
+              <input type="text" id="f-ico" placeholder="12345678">
+            </label>
+            ${!p.models ? "<div></div>" : `
+            <label class="field">
+              <span class="field__label">Konkrétní model <span class="opt">(nepovinné)</span></span>
+              <select id="f-model">
+                <option value="">Celá řada / nevím</option>
+                ${p.models.rows.map((r) => `<option value="${esc(r[0])}">${esc(r[0])}</option>`).join("")}
+              </select>
+            </label>`}
+          </div>
           <div class="gdpr" data-toggle-gdpr>
             <span class="gdpr__box"><span class="check">✓</span></span>
             <span class="gdpr__text">Souhlasím se zpracováním osobních údajů za účelem zaslání prezentace <a href="#" data-stop-link>(GDPR)</a>. <span class="req">*</span></span>
@@ -267,6 +338,7 @@
       submitEl.querySelector(".submit__text").textContent = "Odesílám…";
 
       const p = current();
+      const modelEl = app.querySelector("#f-model");
       const payload = {
         email: emailEl.value.trim(),
         jmeno: (app.querySelector("#f-jmeno").value || "").trim() || null,
@@ -274,13 +346,15 @@
         ico: (app.querySelector("#f-ico").value || "").trim() || null,
         gdpr_souhlas: true,
         product_id: p.id,
-        product_name: p.name
+        product_name: p.name,
+        model: (modelEl && modelEl.value) || null
       };
 
       try {
         await saveRequest(payload);
         state.sent = true;
         state.sentEmail = payload.email;
+        state.sentModel = payload.model;
         render();
       } catch (err) {
         console.error(err);
